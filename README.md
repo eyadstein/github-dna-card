@@ -2,6 +2,8 @@
 
 > Decode your developer identity — built with React + GitHub API.
 
+> The link: https://eyadstein.github.io/github-dna-card
+
 ## ⚡ Quick Start
 
 ```bash
