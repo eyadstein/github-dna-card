@@ -1,0 +1,28 @@
+.screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.lines {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  color: var(--green);
+  width: 340px;
+}
+
+.line {
+  margin-bottom: 6px;
+  animation: fadein 0.3s ease forwards;
+}
+
+.line::before {
+  content: '> ';
+  color: var(--dim);
+}
+
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

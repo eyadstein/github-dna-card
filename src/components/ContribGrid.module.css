@@ -1,0 +1,37 @@
+.section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 12px;
+}
+
+.label::before {
+  content: '// ';
+  color: var(--dim);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(26, 1fr);
+  gap: 3px;
+}
+
+.cell {
+  aspect-ratio: 1;
+  border-radius: 2px;
+  background: var(--border);
+}
+
+.l1 { background: rgba(57, 211, 83, 0.25); }
+.l2 { background: rgba(57, 211, 83, 0.50); }
+.l3 { background: rgba(57, 211, 83, 0.75); }
+.l4 { background: var(--green); }
